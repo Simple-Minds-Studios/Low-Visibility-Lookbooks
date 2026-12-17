@@ -36,3 +36,7 @@ Third-party marks, model services, fonts, and other referenced materials remain 
 
 **Created by Bart Salazar / Simple Minds Studios**  
 Hart, Michigan — 2026
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
